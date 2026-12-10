@@ -1,0 +1,62 @@
+Running main() from /usr/src/googletest/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from OrigFixture
+[ RUN      ] OrigFixture.BUG1_UninitializedSum_REQ10_REQ11
+test_orig.cpp:20: Failure
+Expected equality of these values:
+  avg_int(arr, 4)
+    Which is: 30864
+  5
+
+[  FAILED  ] OrigFixture.BUG1_UninitializedSum_REQ10_REQ11 (0 ms)
+[ RUN      ] OrigFixture.BUG2_DivisionByZero_nEquals0_REQ12
+test_orig.cpp:26: Failure
+Death test: { int r = avg_int(arr, 0); std::exit(r == 0 ? 0 : 3); }
+    Result: died but not with expected exit code:
+            Terminated by signal 8
+Actual msg:
+[  DEATH   ] 
+
+[  FAILED  ] OrigFixture.BUG2_DivisionByZero_nEquals0_REQ12 (0 ms)
+[ RUN      ] OrigFixture.BUG3_NegativeN_ShouldReturn0_REQ15
+test_orig.cpp:34: Failure
+Expected equality of these values:
+  avg_int(arr, -4)
+    Which is: -1
+  0
+
+[  FAILED  ] OrigFixture.BUG3_NegativeN_ShouldReturn0_REQ15 (0 ms)
+[ RUN      ] OrigFixture.BUG3b_NegativeN_LogValueIsGarbage_REQ9
+test_orig.cpp:43: Failure
+Expected equality of these values:
+  g_last
+    Which is: -30864
+  0.0
+    Which is: 0
+
+[  FAILED  ] OrigFixture.BUG3b_NegativeN_LogValueIsGarbage_REQ9 (0 ms)
+[ RUN      ] OrigFixture.BUG4_NullArray_REQ13
+test_orig.cpp:48: Failure
+Death test: { int r = avg_int(nullptr, 3); std::exit(r == 0 ? 0 : 3); }
+    Result: died but not with expected exit code:
+            Terminated by signal 11
+Actual msg:
+[  DEATH   ] 
+
+[  FAILED  ] OrigFixture.BUG4_NullArray_REQ13 (0 ms)
+[ RUN      ] OrigFixture.CONTROL_ThresholdBreakWorks_REQ5
+[       OK ] OrigFixture.CONTROL_ThresholdBreakWorks_REQ5 (0 ms)
+[----------] 6 tests from OrigFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 5 tests, listed below:
+[  FAILED  ] OrigFixture.BUG1_UninitializedSum_REQ10_REQ11
+[  FAILED  ] OrigFixture.BUG2_DivisionByZero_nEquals0_REQ12
+[  FAILED  ] OrigFixture.BUG3_NegativeN_ShouldReturn0_REQ15
+[  FAILED  ] OrigFixture.BUG3b_NegativeN_LogValueIsGarbage_REQ9
+[  FAILED  ] OrigFixture.BUG4_NullArray_REQ13
+
+ 5 FAILED TESTS

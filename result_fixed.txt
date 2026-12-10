@@ -1,0 +1,21 @@
+Running main() from /usr/src/googletest/googletest/src/gtest_main.cc
+[==========] Running 6 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 6 tests from OrigFixture
+[ RUN      ] OrigFixture.BUG1_UninitializedSum_REQ10_REQ11
+[       OK ] OrigFixture.BUG1_UninitializedSum_REQ10_REQ11 (0 ms)
+[ RUN      ] OrigFixture.BUG2_DivisionByZero_nEquals0_REQ12
+[       OK ] OrigFixture.BUG2_DivisionByZero_nEquals0_REQ12 (0 ms)
+[ RUN      ] OrigFixture.BUG3_NegativeN_ShouldReturn0_REQ15
+[       OK ] OrigFixture.BUG3_NegativeN_ShouldReturn0_REQ15 (0 ms)
+[ RUN      ] OrigFixture.BUG3b_NegativeN_LogValueIsGarbage_REQ9
+[       OK ] OrigFixture.BUG3b_NegativeN_LogValueIsGarbage_REQ9 (0 ms)
+[ RUN      ] OrigFixture.BUG4_NullArray_REQ13
+[       OK ] OrigFixture.BUG4_NullArray_REQ13 (0 ms)
+[ RUN      ] OrigFixture.CONTROL_ThresholdBreakWorks_REQ5
+[       OK ] OrigFixture.CONTROL_ThresholdBreakWorks_REQ5 (0 ms)
+[----------] 6 tests from OrigFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 6 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 6 tests.
